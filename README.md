@@ -37,6 +37,15 @@ Labs are arranged in order: Lab-1 first, then each lab with its parts.
 - [Lab-5.2 - Task 3: Quotient and remainder through reference parameters](Lab-5/Lab-5.2/task3.cpp)
 - [Lab-5.3 - Task 4: Variable scope: local and global variables with the same name](Lab-5/Lab-5.3/task4.cpp)
 
+## Lab-6: Recursion and Modular Programming
+
+- [Lab-6 - Task 1: Binary to decimal using recursion](Lab-6/task1.cpp)
+- [Lab-6.1 - Task 2: Tower of Hanoi](Lab-6/Lab-6.1/task2.cpp)
+- [Lab-6.2 - Task 3: Fibonacci timing, recursive vs loop](Lab-6/Lab-6.2/task3.cpp)
+- [Lab-6.3 - Task 4: Modular program main file](Lab-6/Lab-6.3/task4.cpp)
+- [Lab-6.3 - Task 4: Header file](Lab-6/Lab-6.3/mathutil.h)
+- [Lab-6.3 - Task 4: Source file](Lab-6/Lab-6.3/mathutil.cpp)
+
 ## Lab-7: One-Dimensional Arrays and std::vector
 
 - [Lab-7 - Task 1: Marks above the average](Lab-7/task1.cpp)
@@ -64,3 +73,17 @@ Labs are arranged in order: Lab-1 first, then each lab with its parts.
 - [Lab-10.1 - Task 2: Total and average land holding](Lab-10/Lab-10.1/task2.cpp)
 - [Lab-10.2 - Task 3: Nested structure for the registration date](Lab-10/Lab-10.2/task3.cpp)
 - [Lab-10.3 - Task 4: Update a record by ID](Lab-10/Lab-10.3/task4.cpp)
+
+## Lab-11: File Input and Output
+
+- [Lab-11 - Task 1: Append temperature readings to a log file](Lab-11/task1.cpp)
+- [Lab-11.1 - Task 2: Student marks CSV to grade report](Lab-11/Lab-11.1/task2.cpp)
+- [Lab-11.2 - Task 3: Count lines, words and characters](Lab-11/Lab-11.2/task3.cpp)
+- [Lab-11.3 - Task 4: Copy a file in upper case](Lab-11/Lab-11.3/task4.cpp)
+
+## Lab-12: Testing and Debugging; Integrated Problem Solving
+
+- [Lab-12 - Task 1: Five defects found and fixed](Lab-12/task1.cpp)
+- [Lab-12.1 - Task 2: Ten test cases for grade function](Lab-12/Lab-12.1/task2.cpp)
+- [Lab-12.2 - Task 3: Run-time error and logical error](Lab-12/Lab-12.2/task3.cpp)
+- [Lab-12.3 - Task 4: Refactored program, tests still pass](Lab-12/Lab-12.3/task4.cpp)
